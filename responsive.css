@@ -1,0 +1,410 @@
+/* =============================================
+   RESPONSIVE DESIGN SYSTEM
+   Mobile & Tablet Optimizations
+   ============================================= */
+
+/* ---------------------------------------------
+   TABLET & SMALL DESKTOP (<= 992px)
+   --------------------------------------------- */
+@media (max-width: 992px) {
+    .container {
+        padding: 0 15px;
+    }
+
+    .hero-content {
+        width: 70%;
+    }
+
+    .hero-content h1 {
+        font-size: 4rem;
+    }
+
+    .location-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        grid-auto-rows: 220px;
+    }
+
+    /* Adjust span for 2 columns */
+    .item-large {
+        grid-column: span 2;
+        grid-row: span 2;
+    }
+
+    .item-wide {
+        grid-column: span 2;
+        grid-row: span 1;
+    }
+
+    .item-tall,
+    .item-regular {
+        grid-column: span 1;
+    }
+
+    .bouquet-cluster {
+        width: 35vw;
+    }
+}
+
+/* ---------------------------------------------
+   MOBILE PHONES (<= 768px)
+   --------------------------------------------- */
+@media (max-width: 768px) {
+    .section-padding {
+        padding: 60px 0;
+    }
+
+    .splash-title {
+        font-size: 2.8rem;
+    }
+
+    .guest-name {
+        font-size: 1.5rem;
+    }
+
+    .splash-content {
+        padding: 40px 20px;
+        width: 90%;
+    }
+
+    .hero-content {
+        width: 80%;
+    }
+
+    .hero-content h1 {
+        font-size: 3rem;
+        margin-bottom: 10px;
+    }
+
+    .hero-content p {
+        font-size: 1.2rem;
+    }
+
+    .hero-content .reveal-text:first-child {
+        font-size: 0.9rem;
+    }
+
+    .quote-text {
+        font-size: 1.5rem;
+    }
+
+    .couple-grid {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .couple-divider {
+        padding: 20px 0;
+        transform: rotate(90deg);
+        /* Rotate the '&' symbol nicely */
+    }
+
+    .bouquet-cluster {
+        width: 25vw !important;
+    }
+
+    .bouquet-left .parallax-layer img {
+        width: 130%;
+        margin-left: -35% !important;
+        /* Move more to the left */
+    }
+
+    .bouquet-right .parallax-layer img {
+        width: 130%;
+        margin-right: -35% !important;
+        /* Move more to the right */
+        transform: scaleX(-1);
+    }
+
+    .layer-side img,
+    .layer-side-left img,
+    .layer-side-bottom img,
+    .layer-side-bottom-left img {
+        width: 45vw !important;
+        height: auto !important;
+    }
+
+    .layer-side-bottom-left,
+    .layer-side-bottom {
+        bottom: 0;
+        top: auto;
+        height: 40% !important;
+    }
+
+    .layer-bottom {
+        bottom: 0;
+        height: 25% !important;
+        align-items: flex-end;
+        z-index: 5;
+        /* Stack above bottom corners */
+    }
+
+    .layer-bottom img {
+        width: 100% !important;
+        max-width: none !important;
+        margin-bottom: -5% !important;
+        transform: none !important;
+    }
+
+    /* Shift flowers down to stack them at the bottom with slight offsets for "menumpuk" look */
+    .bouquet-left .layer-flower,
+    .bouquet-right .layer-flower-2 {
+        top: -2% !important;
+    }
+
+    /* Stacked bottom layers with horizontal variations */
+    .bouquet-left .layer-flower-3 {
+        top: 82% !important;
+        margin-left: -15% !important;
+    }
+
+    .bouquet-right .layer-flower-4 {
+        top: 82% !important;
+        margin-right: -15% !important;
+    }
+
+    .bouquet-left .layer-extra-1 {
+        top: 85% !important;
+        margin-left: -10% !important;
+        opacity: 1 !important;
+        z-index: 7;
+    }
+
+    .bouquet-right .layer-extra-2 {
+        top: 85% !important;
+        margin-right: -10% !important;
+        opacity: 1 !important;
+        z-index: 7;
+    }
+
+    .bouquet-left .layer-couple {
+        top: 88% !important;
+        margin-left: -20% !important;
+        z-index: 8;
+    }
+
+    .bouquet-right .layer-couple-2 {
+        top: 88% !important;
+        margin-right: -20% !important;
+        z-index: 8;
+    }
+
+    .bouquet-left .layer-extra-3 {
+        top: 92% !important;
+        margin-left: -25% !important;
+        opacity: 1 !important;
+        z-index: 9;
+    }
+
+    .bouquet-right .layer-extra-4 {
+        top: 92% !important;
+        margin-right: -25% !important;
+        opacity: 1 !important;
+        z-index: 9;
+    }
+
+    .bouquet-left .layer-flower-5 {
+        top: 95% !important;
+        margin-left: -5% !important;
+    }
+
+    .bouquet-right .layer-flower-6 {
+        top: 95% !important;
+        margin-right: -5% !important;
+    }
+
+    .bouquet-left .layer-couple-3 {
+        top: 100% !important;
+        margin-left: -30% !important;
+    }
+
+    .bouquet-right .layer-couple-4 {
+        top: 100% !important;
+        margin-right: -30% !important;
+    }
+
+    .layer-side-bottom-left,
+    .layer-side-bottom {
+        bottom: -5% !important;
+        height: 45% !important;
+        z-index: 6 !important;
+        /* Stack above bouquets */
+    }
+
+    .layer-side-bottom img,
+    .layer-side-bottom-left img {
+        width: 60vw !important;
+        /* Larger for better stacking */
+    }
+
+    .layer-bottom img {
+        width: 110% !important;
+        margin-bottom: -10% !important;
+    }
+
+    /* Remove the semi-circle arch masks */
+    .couple::before,
+    .quotes::before {
+        display: none !important;
+    }
+
+    .couple {
+        padding-top: 60px !important;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(3, 1fr);
+        grid-auto-rows: 25vw;
+        gap: 10px;
+    }
+
+    /* Maintain identical layout, just smaller */
+    .item-large {
+        grid-column: span 2;
+        grid-row: span 2;
+    }
+
+    .item-wide {
+        grid-column: span 2;
+        grid-row: span 1;
+    }
+
+    .item-tall {
+        grid-column: span 1;
+        grid-row: span 2;
+    }
+
+    .item-regular {
+        grid-column: span 1;
+        grid-row: span 1;
+    }
+}
+
+/* ---------------------------------------------
+   EXTRA SMALL MOBILE (<= 480px)
+   --------------------------------------------- */
+@media (max-width: 480px) {
+    .hero-content {
+        width: 100%;
+        padding: 0 10px;
+    }
+
+    .hero-content h1 {
+        font-size: 3.5rem;
+    }
+
+    .hero-content p {
+        font-size: 1rem;
+    }
+
+    .couple {
+        padding-top: 150px;
+    }
+
+    .couple-photo-wrapper {
+        width: 200px;
+        height: 280px;
+    }
+
+    .couple-name {
+        font-size: 1.8rem;
+    }
+
+    .bouquet-cluster {
+        width: 12vw;
+    }
+
+    .layer-side img,
+    .layer-side-left img,
+    .layer-side-bottom img,
+    .layer-side-bottom-left img {
+        width: 35vw;
+    }
+
+    .section-title {
+        font-size: 2.2rem;
+        margin-bottom: 40px;
+    }
+
+    .quote-icon {
+        font-size: 4rem;
+        margin-bottom: -20px;
+    }
+
+    .quote-text {
+        font-size: 1.2rem;
+    }
+}
+
+/* ---------------------------------------------
+   ULTRA SMALL SMARTPHONES (<= 375px)
+   (e.g., iPhone SE, Galaxy Fold front screen, old devices)
+   --------------------------------------------- */
+@media (max-width: 375px) {
+    .section-padding {
+        padding: 40px 0;
+    }
+
+    .splash-title {
+        font-size: 2.2rem;
+    }
+
+    .splash-subtitle {
+        font-size: 0.8rem;
+        letter-spacing: 2px;
+    }
+
+    .splash-guest-box {
+        padding: 15px;
+    }
+
+    .guest-name {
+        font-size: 1.3rem;
+    }
+
+    .btn-open {
+        font-size: 0.9rem;
+        padding: 12px 20px;
+    }
+
+    .hero-content h1 {
+        font-size: 3rem;
+        word-break: keep-all;
+    }
+
+    .couple {
+        padding-top: 130px;
+    }
+
+    .couple-photo-wrapper {
+        width: 180px;
+        height: 250px;
+    }
+
+    .section-title {
+        font-size: 1.8rem;
+    }
+
+    .location-card {
+        padding: 30px 20px;
+    }
+
+    .location-card h3 {
+        font-size: 1.5rem;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(3, 1fr);
+        grid-auto-rows: 25vw;
+        gap: 10px;
+    }
+
+    /* Adjust bottom flower so it isn't huge on tiny screens */
+    .layer-bottom img {
+        width: 90%;
+        margin-bottom: -8%;
+    }
+}
